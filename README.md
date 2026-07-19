@@ -1,6 +1,6 @@
 # first-pr-practice
 
-A tiny greeting funtion used to practice opening a first pull request on GitHub.
+A tiny greeting function used to practice opening a first pull request on GitHub.
 
 ## Usage
 
